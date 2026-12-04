@@ -33,7 +33,7 @@ jobs:
           make build
         working-directory: provider
 
-      - uses: aws-actions/configure-aws-credentials@v6.3.1
+      - uses: aws-actions/configure-aws-credentials@v6.3.2
         with:
           aws-region: us-east-1
           role-to-assume: arn:aws:iam::978218332026:role/github-app-token-github-actions-us-east-1
